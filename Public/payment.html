@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>eSewa Payment</title>
+</head>
+<body>
+    <h2>Pay for Your Order</h2>
+
+    <form id="paymentForm">
+        <label>Order ID:</label>
+        <input type="text" id="orderId" required>
+
+        <br><br>
+
+        <label>Login JWT Token:</label>
+        <input type="password" id="token" required>
+
+        <br><br>
+
+        <button type="submit">Continue to eSewa</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        const paymentForm = document.getElementById("paymentForm");
+        const message = document.getElementById("message");
+
+        paymentForm.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            const orderId = document.getElementById("orderId").value.trim();
+            const token = document.getElementById("token").value.trim();
+
+            message.textContent = "Preparing your payment...";
+
+            try {
+                const response = await fetch(
+                    `/payment/esewa/initiate/${encodeURIComponent(orderId)}`,
+                    {
+                        method: "POST",
+                        headers: {
+                            "Authorization": `Bearer ${token}`,
+                            "Content-Type": "application/json"
+                        }
+                    }
+                );
+
+                const result = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(result.message || "Payment initiation failed.");
+                }
+
+                // Create a form that submits directly to eSewa
+                const esewaForm = document.createElement("form");
+                esewaForm.method = "POST";
+                esewaForm.action = result.paymentUrl;
+
+                Object.entries(result.formData).forEach(([key, value]) => {
+                    const input = document.createElement("input");
+                    input.type = "hidden";
+                    input.name = key;
+                    input.value = value;
+                    esewaForm.appendChild(input);
+                });
+
+                document.body.appendChild(esewaForm);
+                esewaForm.submit();
+
+            } catch (error) {
+                message.textContent = error.message;
+            }
+        });
+    </script>
+</body>
+</html>

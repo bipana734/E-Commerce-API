@@ -173,20 +173,17 @@ Use Postman to test the API endpoints.
 For protected routes, include your JWT token in the Postman Authorization tab using **Bearer Token**.
 ## API Screenshots
 
-### 1. Get All Products
-![Get All Products](screenshots/products.png)
+### 1. add product in the card
+![add Products](addcart.png)
 
-### 2. Customer Registration
-![Customer Registration](screenshots/register.png)
+### 2. Remove product
+![removeproduct](removeproduct.png)
 
-### 3. Customer Login
-![Customer Login](screenshots/login.png)
+### 3. User Profile
+![User Profile](authprofile.png)
 
-### 4. User Profile
-![User Profile](screenshots/profile.png)
-
-### 5. Add Product to Cart
-![Add Product to Cart](screenshots/cart.png)
+### 4. Add Product to Cart
+![Add Product to Cart](cart.png)
 
 ## Author
 

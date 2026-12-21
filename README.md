@@ -171,6 +171,22 @@ Use Postman to test the API endpoints.
 | POST   | `/payment/esewa/initiate/:orderId` | Initiate eSewa payment           |
 
 For protected routes, include your JWT token in the Postman Authorization tab using **Bearer Token**.
+## API Screenshots
+
+### 1. Get All Products
+![Get All Products](screenshots/products.png)
+
+### 2. Customer Registration
+![Customer Registration](screenshots/register.png)
+
+### 3. Customer Login
+![Customer Login](screenshots/login.png)
+
+### 4. User Profile
+![User Profile](screenshots/profile.png)
+
+### 5. Add Product to Cart
+![Add Product to Cart](screenshots/cart.png)
 
 ## Author
 

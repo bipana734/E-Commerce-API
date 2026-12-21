@@ -53,6 +53,25 @@ A backend REST API for an e-commerce application built using Node.js, Express.js
 - Postman
 - eSewa ePay API
 
+## Live Deployment
+
+The E-Commerce API is successfully deployed and accessible online using Render.
+
+**Live API Base URL:**  
+https://bipana-ecommerce-api.onrender.com
+
+### Deployment Configuration
+
+- **Hosting Platform:** Render
+- **Database:** MongoDB Atlas
+- **Source Code:** GitHub
+- **Runtime:** Node.js
+- **Backend Framework:** Express.js
+
+The deployed API has been tested successfully using Postman.
+
+Protected endpoints require JWT Bearer Token authentication.
+
 ## Project Structure
 
 ```text
@@ -134,7 +153,7 @@ Use Postman to test the API endpoints.
 | GET    | `/`                                | Welcome message                  |
 | POST   | `/auth/register`                   | Register customer                |
 | POST   | `/auth/login`                      | Login customer                   |
-| GET    |                                    | View use`/auth/profile`r profile |
+| GET    |`/auth/profile`                     | View user profile                |
 | GET    | `/products`                        | Get all products                 |
 | GET    | `/products/search?name=...`        | Search products                  |
 | GET    | `/products/:id`                    | Get product by ID                |
@@ -158,5 +177,13 @@ For protected routes, include your JWT token in the Postman Authorization tab us
 Bipana Gurung
 
 ## Project Status
+- Backend API development completed.
+- Core API endpoints tested successfully using Postman.
+- JWT authentication and role-based authorization implemented.
+- MongoDB Atlas database integration completed.
+- Backend successfully deployed on Render.
+- Live API endpoints tested successfully.
+- eSewa sandbox payment verification and testing are still pending.
 
-Backend API development and core endpoint testing completed. eSewa sandbox payment testing and backend deployment are pending.
+**Deployment URL:** https://bipana-ecommerce-api.onrender.com
+

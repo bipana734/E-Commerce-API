@@ -174,16 +174,16 @@ For protected routes, include your JWT token in the Postman Authorization tab us
 ## API Screenshots
 
 ### 1. add product in the card
-![add Products](addcart.png)
-
+### Add Product to Cart
+![Add Product to Cart](screenshots/addcart.png)
 ### 2. Remove product
-![removeproduct](removeproduct.png)
+![removeproduct](screenshots/removeproduct.png)
 
 ### 3. User Profile
-![User Profile](authprofile.png)
+![User Profile](screenshots/authprofile.png)
 
 ### 4. Add Product to Cart
-![Add Product to Cart](cart.png)
+![Add Product to Cart](screenshots/cart.png)
 
 ## Author
 

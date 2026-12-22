@@ -198,5 +198,12 @@ Bipana Gurung
 - Live API endpoints tested successfully.
 - eSewa sandbox payment verification and testing are still pending.
 
-**Deployment URL:** https://bipana-ecommerce-api.onrender.com
+## Project Reference
+
+**Roadmap.sh Project:** https://roadmap.sh/projects/ecommerce-api
+
+**GitHub Repository:** https://github.com/bipana734/E-Commerce-API
+
+**Live Deployment:** https://bipana-ecommerce-api.onrender.com
+
 
